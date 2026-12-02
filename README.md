@@ -132,7 +132,6 @@ cp .env.example .env
 | `PUBLIC_SUPABASE_ANON_KEY` | Supabase publishable (anon) key                          |
 | `DATABASE_URL`             | Pooled PostgreSQL connection string (`?pgbouncer=true`)  |
 | `DIRECT_URL`               | Direct PostgreSQL connection string, used by Prisma migrations |
-| `CRON_SECRET`              | Secret used by scheduled (cron) tasks                    |
 
 ### Database setup
 
@@ -234,8 +233,7 @@ bun run preview
 ├── .env.example       # Environment variable template
 ├── prisma.config.ts   # Prisma configuration
 ├── svelte.config.js   # SvelteKit configuration
-├── vite.config.js     # Vite configuration
-└── vercel.json        # Vercel configuration
+└── vite.config.js     # Vite configuration
 ```
 
 ## Scaffolding command
